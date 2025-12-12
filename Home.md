@@ -14,4 +14,5 @@ The Main Features of the game are:
 - Progress Bar
 - Win Screen
 - Lose Screen
+
 These features are explained in greater detail in the pages of the wiki.
