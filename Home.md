@@ -1,4 +1,4 @@
-# Welcome to the Pancake_Clicker_Verilog wiki!
+# Welcome
 
 This project is a collaboration between Justin Zink and Ethan D'Ambrosia. 
 
