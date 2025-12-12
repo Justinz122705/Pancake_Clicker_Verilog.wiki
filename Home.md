@@ -8,7 +8,7 @@ The goal of our project was to make a Verilog HDL implementation of the online i
 - Start Screen
 - Movable Cursor 
 - Keyboard Interfacing
-- Upgrades
+- Game Logic
 - Static Images 
 - Counter & Timer
 - Progress Bar
