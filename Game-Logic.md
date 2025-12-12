@@ -1,0 +1,5 @@
+The game logic is not terrible complex due to its linear nature. You start in the START state until enter is pressed. Once this occurs the game begins where you have 6 minutes to get 10,000 pancakes. The game continues until either condition is met. In the first game state you collect a single pancake when clicking it. You can buy the first upgrade once you have 10 pancakes and it will subtract the cost from your total pancakes. With this upgrade you get 2 pancakes per click. On the second you still get two pancakes per click but now every second you will automatically get one additional pancake. The second is based off of the internal CLOCK_50 of the FPGA with the module tucker_ticker.v. The upgrades continue according to the upgrade list displayed on the game screen. 
+
+<img width="437" height="433" alt="image" src="https://github.com/user-attachments/assets/0e6e8028-5d3c-4528-87c8-0108823d36de" />
+
+Once all upgrades are bought there are no more purchases available and you simply go until the 6 minutes is up or you collect 10,000 pancakes.
