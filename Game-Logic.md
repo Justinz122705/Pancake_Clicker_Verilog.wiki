@@ -2,4 +2,8 @@ The game logic is not terrible complex due to its linear nature. You start in th
 
 <img width="437" height="433" alt="image" src="https://github.com/user-attachments/assets/0e6e8028-5d3c-4528-87c8-0108823d36de" />
 
-Once all upgrades are bought there are no more purchases available and you simply go until the 6 minutes is up or you collect 10,000 pancakes.
+Once all upgrades are bought there are no more purchases available and you simply go until the 6 minutes is up or you collect 10,000 pancakes. The first linked video shows sample gameplay at the start with clicking the pancake and buying an upgrade. The second video demonstrates that you cannot buy upgrades unless you have enough pancakes.
+
+https://www.youtube.com/shorts/7vhdsqB6ihA
+
+https://www.youtube.com/shorts/BRWldKNuqiU
