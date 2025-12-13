@@ -1,1 +1,1 @@
-We had fun :)
+Overall, Pancake Clicker took well over 80 hours combined for us to create. From a simple finite state machine to the final game, we went through about 9 major “stages” of the game. These stages had different challenges we had to overcome, each with its own unique problem. For example, the movable cursor took a while to get working. Each stage of development involved us adding a new feature that changes the game design in some way. Neither of us expected the final product to look, function, and play as it sits today. 
