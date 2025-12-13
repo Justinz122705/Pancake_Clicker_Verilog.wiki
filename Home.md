@@ -12,7 +12,6 @@ The goal of our project was to make a Verilog HDL implementation of the online i
 - Static Images 
 - Counter & Timer
 - Progress Bar
-- Win Screen
-- Lose Screen
+- Win/Lose Screen
 
 These features are explained in greater detail in the pages of the wiki.
