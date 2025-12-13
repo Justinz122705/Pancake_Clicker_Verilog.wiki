@@ -1,5 +1,3 @@
-### Keyboard
-
 The keyboard used in this project was a PS2 keyboard. To use the keyboard, we implemented an FSM in the module called keyboard.v. 
 
 <img width="393" height="465" alt="keyboard_fsm_image" src="https://github.com/user-attachments/assets/1672e6ab-fbf1-4390-939a-b4d57b18b0e3" />
