@@ -4,4 +4,6 @@ The counter and timer simply put is the seven segment display implemented on the
 
 <img width="177" height="78" alt="timer_image" src="https://github.com/user-attachments/assets/67f66f2d-1c79-4ad8-b854-1d8f61fa16df" />
 
-To achieve this we passed the internal count signal and timer signal through a seven segment decoder to separate them into their respective digits. With each number we could then tell the VGA to color in the pixels accordingly. The modules vga_seven_segment.v and vga_timer.v achieve this. These modules were developed with the help of Claude (https://claude.ai). 
+To achieve this we passed the internal count signal and timer signal through a seven segment decoder to separate them into their respective digits. With each number we could then tell the VGA to color in the pixels accordingly. The modules vga_seven_segment.v and vga_timer.v achieve this. These modules were developed with the help of Claude (https://claude.ai). Below is a video demonstrating the timer counting down. 
+
+https://www.youtube.com/shorts/jvTZPHPM9r8
